@@ -1,0 +1,25 @@
+{
+  "--": ["–", "En Dash"],
+  "---": ["—", "Em Dash"],
+  "-.": ["‒", "Figure Dash"],
+  "..": ["…", "Ellipsis"],
+  "...": ["…", "Ellipsis"],
+
+  "''": ["’", "Right Single Quotation Mark"],
+  "``": ["‘", "Left Single Quotation Mark"],
+  "\"\"": ["”", "Right Double Quotation Mark"],
+  "````": ["“", "Left Double Quotation Mark"],
+  "'`": ["‚", "Single Low-9 Quotation Mark"],
+  "\"`": ["„", "Double Low-9 Quotation Mark"],
+
+  "<<": ["«", "Left-Pointing Double Angle Quotation Mark (Guillemet)"],
+  ">>": ["»", "Right-Pointing Double Angle Quotation Mark (Guillemet)"],
+  "<:": ["‹", "Single Left-Pointing Angle Quotation Mark"],
+  ">:": ["›", "Single Right-Pointing Angle Quotation Mark"],
+
+  "::": ["∶", "Ratio (Colon Operator)"],
+  "!!": ["‼", "Double Exclamation Mark"],
+  "!?": ["⁉", "Exclamation Question Mark"],
+  "?!": ["⁈", "Question Exclamation Mark"],
+  "?!?": ["‽", "Interrobang"]
+}

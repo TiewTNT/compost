@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <path d="m16 5c12 0 12 0 12 12s0 12-12 12-12 0-12-12 0-12 12-12z" fill="none" stroke="#3d2919" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="paint-order:fill markers stroke"/>
+  <path d="m16 3c12 0 12 0 12 12s0 12-12 12-12 0-12-12 0-12 12-12z" fill="#9d7f61" stroke="#62462c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="paint-order:fill markers stroke"/>
+  <g stroke="#211913" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <g fill="#211913">
+      <circle cx="8.5" cy="11.5" r=".5" style="paint-order:fill markers stroke"/>
+      <circle cx="8.5" cy="17.5" r=".5" style="paint-order:fill markers stroke"/>
+      <circle cx="12.5" cy="11.5" r=".5" style="paint-order:fill markers stroke"/>
+      <circle cx="12.5" cy="17.5" r=".5" style="paint-order:fill markers stroke"/>
+      <path d="m9 17.5v1.5c0 1-1 2-1 2" style="paint-order:fill markers stroke"/>
+      <path d="m13 17.75v1.25c0 1-1 2-1 2" style="paint-order:fill markers stroke"/>
+      <path d="m17 8v14" style="paint-order:fill markers stroke"/>
+    </g>
+    <path d="m24 8c-1 2-2 4-3 5-1.5811 1.5811-3 2-4 2" fill="none" style="paint-order:fill markers stroke"/>
+    <path d="m21 13s3 2 3 6v3" fill="none" style="paint-order:fill markers stroke"/>
+  </g>
+</svg>

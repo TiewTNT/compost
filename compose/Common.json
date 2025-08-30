@@ -1,0 +1,14 @@
+{
+  "xx": ["×", "Multiplication Sign"],
+  "^2": ["²", "Superscript Two"],
+  "^3": ["³", "Superscript Three"],
+  "^1": ["¹", "Superscript One"],
+  "^0": ["⁰", "Superscript Zero"],
+  "xxx": ["✖", "Heavy Multiplication X"],
+  "vv": ["✔", "Check Mark"],
+  "1/2": ["½", "Vulgar Fraction One Half"],
+  "1/4": ["¼", "Vulgar Fraction One Quarter"],
+  "3/4": ["¾", "Vulgar Fraction Three Quarters"],
+  "1/3": ["⅓", "Vulgar Fraction One Third"],
+  "2/3": ["⅔", "Vulgar Fraction Two Thirds"]
+}

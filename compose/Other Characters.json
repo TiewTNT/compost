@@ -1,0 +1,216 @@
+{
+  "French": {
+    "a`": [
+      "à",
+      "Latin Small Letter A with Grave"
+    ],
+    "e`": [
+      "è",
+      "Latin Small Letter E with Grave"
+    ],
+    "a'": [
+      "á",
+      "Latin Small Letter A with Acute"
+    ],
+    "c,": [
+      "ç",
+      "Latin Small Letter C with Cedilla"
+    ],
+    "oe": [
+      "œ",
+      "Latin Small Ligature OE"
+    ]
+  },
+  "Spanish": {
+    "a'": [
+      "á",
+      "Latin Small Letter A with Acute"
+    ],
+    "n~": [
+      "ñ",
+      "Latin Small Letter N with Tilde"
+    ],
+    "u:": [
+      "ü",
+      "Latin Small Letter U with Diaeresis"
+    ]
+  },
+  "Portuguese": {
+    "a~": [
+      "ã",
+      "Latin Small Letter A with Tilde"
+    ],
+    "o~": [
+      "õ",
+      "Latin Small Letter O with Tilde"
+    ],
+    "c,": [
+      "ç",
+      "Latin Small Letter C with Cedilla"
+    ]
+  },
+  "German": {
+    "a:": [
+      "ä",
+      "Latin Small Letter A with Diaeresis"
+    ],
+    "o:": [
+      "ö",
+      "Latin Small Letter O with Diaeresis"
+    ],
+    "u:": [
+      "ü",
+      "Latin Small Letter U with Diaeresis"
+    ],
+    "ss": [
+      "ß",
+      "Latin Small Letter Sharp S"
+    ]
+  },
+  "Polish": {
+    "a,": [
+      "ą",
+      "Latin Small Letter A with Ogonek"
+    ],
+    "c,": [
+      "ć",
+      "Latin Small Letter C with Acute"
+    ],
+    "e,": [
+      "ę",
+      "Latin Small Letter E with Ogonek"
+    ],
+    "l/": [
+      "ł",
+      "Latin Small Letter L with Stroke"
+    ],
+    "n'": [
+      "ń",
+      "Latin Small Letter N with Acute"
+    ],
+    "s'": [
+      "ś",
+      "Latin Small Letter S with Acute"
+    ],
+    "z.": [
+      "ż",
+      "Latin Small Letter Z with Dot Above"
+    ]
+  },
+  "Czech/Slovak": {
+    "c^": [
+      "č",
+      "Latin Small Letter C with Caron"
+    ],
+    "s^": [
+      "š",
+      "Latin Small Letter S with Circumflex (Caron)"
+    ],
+    "r^": [
+      "ř",
+      "Latin Small Letter R with Caron"
+    ],
+    "d^": [
+      "ď",
+      "Latin Small Letter D with Caron"
+    ],
+    "t^": [
+      "ť",
+      "Latin Small Letter T with Caron"
+    ]
+  },
+  "Turkish": {
+    "c,": [
+      "ç",
+      "Latin Small Letter C with Cedilla"
+    ],
+    "s,": [
+      "ş",
+      "Latin Small Letter S with Cedilla"
+    ],
+    "g:": [
+      "ğ",
+      "Latin Small Letter G with Breve (dot)"
+    ]
+  },
+  "General": {
+    "ae": [
+      "æ",
+      "Latin Small Ligature AE"
+    ],
+    "AE": [
+      "Æ",
+      "Latin Capital Ligature AE"
+    ],
+    "*`": [
+      "̀",
+      "Combining Grave Accent"
+    ],
+    "*'": [
+      "́",
+      "Combining Acute Accent"
+    ]
+  },
+  "Combining": {
+    "*`": [
+      "̀",
+      "Combining Grave Accent"
+    ],
+    "*'": [
+      "́",
+      "Combining Acute Accent"
+    ],
+    "*^": [
+      "̂",
+      "Combining Circumflex Accent"
+    ],
+    "*~": [
+      "̃",
+      "Combining Tilde"
+    ],
+    "*:": [
+      "̈",
+      "Combining Diaeresis"
+    ],
+    "*.": [
+      "̇",
+      "Combining Dot Above"
+    ],
+    "*-": [
+      "̄",
+      "Combining Macron"
+    ],
+    "*_": [
+      "̱",
+      "Combining Macron Below"
+    ],
+    "*,": [
+      "̧",
+      "Combining Cedilla"
+    ],
+    "*\"": [
+      "̈",
+      "Combining Diaeresis"
+    ],
+    "*<": [
+      "̆",
+      "Combining Breve"
+    ],
+    "*>": [
+      "̊",
+      "Combining Ring Above"
+    ],
+    "**": [
+      "̊",
+      "Combining Ring Above"
+    ],
+    "*#": [
+      "̡",
+      "Combining Palatalized Hook Below"
+    ],
+    "*(": [
+      "̖",
+      "Combining Grave Accent Below"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$e": ["€", "Euro"],
+  "$l": ["£", "Pound Sterling"],
+  "$y": ["¥", "Yen / Yuan"],
+  "$c": ["¢", "Cent"],
+  "$$": ["¤", "Generic Currency Sign"],
+
+  "$u": ["$", "Dollar"],
+  "$a": ["₳", "Argentine Austral (historical)"],
+  "$b": ["฿", "Thai Baht"],
+  "$r": ["₹", "Indian Rupee"],
+  "$k": ["₭", "Lao Kip"],
+  "$n": ["₦", "Nigerian Naira"],
+  "$t": ["₮", "Mongolian Tögrög"],
+  "$w": ["₩", "South Korean Won"],
+  "$h": ["₴", "Ukrainian Hryvnia"],
+
+  "$m": ["₥", "Mill (1/10 cent, obsolete)"],
+  "$f": ["ƒ", "Dutch Guilder / Florin"],
+  "$d": ["₫", "Vietnamese Dong"],
+  "$s": ["₪", "Israeli Shekel"],
+  "$o": ["៛", "Cambodian Riel"],
+  "$g": ["₲", "Paraguayan Guarani"],
+  "$p": ["₱", "Philippine Peso"]
+}

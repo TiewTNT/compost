@@ -1,0 +1,41 @@
+{
+  "->": ["→", "Right Arrow"],
+  "<-": ["←", "Left Arrow"],
+  "<>": ["↔", "Left Right Arrow"],
+  "=>": ["⇒", "Right Double Arrow (Implies)"],
+  "=<": ["⇐", "Left Double Arrow"],
+  "<=>": ["⇔", "Left Right Double Arrow"],
+  "<->": ["↔", "Left Right Arrow"],
+  "-->": ["⟶", "Long Right Arrow"],
+  "<--": ["⟵", "Long Left Arrow"],
+  "==>": ["⟹", "Long Right Double Arrow"],
+  "<==": ["⟸", "Long Left Double Arrow"],
+  "<==>": ["⟺", "Long Left Right Double Arrow"],
+
+  "^v": ["⇵", "Downwards Arrow Above Upwards Arrow"],
+  "v^": ["⇅", "Upwards Arrow Above Downwards Arrow"],
+  "^^": ["⇑", "Upwards Double Arrow"],
+  "vv": ["⇓", "Downwards Double Arrow"],
+  "||": ["⇕", "Up Down Double Arrow"],
+  "|->": ["↦", "Rightwards Arrow with Hook"],
+  "<-|": ["↤", "Leftwards Arrow with Hook"],
+  "->>": ["↠", "Rightwards Two-Headed Arrow"],
+  "<<-": ["↞", "Leftwards Two-Headed Arrow"],
+  ">>-": ["⤖", "Right Arrow with Tail"],
+  "-<<": ["⤛", "Left Arrow with Tail"],
+
+  "~>": ["↝", "Rightwards Wave Arrow"],
+  "<~": ["↜", "Leftwards Wave Arrow"],
+  "~>>": ["⇝", "Rightwards Squiggle Arrow"],
+  "<<~": ["⇜", "Leftwards Squiggle Arrow"],
+
+  "up": ["↑", "Up Arrow"],
+  "down": ["↓", "Down Arrow"],
+  "left": ["←", "Left Arrow"],
+  "right": ["→", "Right Arrow"],
+
+  "u=>": ["⇑", "Upwards Double Arrow"],
+  "d=>": ["⇓", "Downwards Double Arrow"],
+  "l=>": ["⇐", "Leftwards Double Arrow"],
+  "r=>": ["⇒", "Rightwards Double Arrow"]
+}

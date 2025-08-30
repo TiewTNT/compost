@@ -1,0 +1,138 @@
+{
+  " Superscripts": {
+    "^0": ["⁰", "Superscript Zero"],
+    "^1": ["¹", "Superscript One"],
+    "^2": ["²", "Superscript Two"],
+    "^3": ["³", "Superscript Three"],
+    "^4": ["⁴", "Superscript Four"],
+    "^5": ["⁵", "Superscript Five"],
+    "^6": ["⁶", "Superscript Six"],
+    "^7": ["⁷", "Superscript Seven"],
+    "^8": ["⁸", "Superscript Eight"],
+    "^9": ["⁹", "Superscript Nine"],
+    "^+": ["⁺", "Superscript Plus"],
+    "^-": ["⁻", "Superscript Minus"],
+    "^=": ["⁼", "Superscript Equals"],
+    "^(": ["⁽", "Superscript Left Parenthesis"],
+    "^)": ["⁾", "Superscript Right Parenthesis"],
+    "^n": ["ⁿ", "Superscript Latin Small Letter N"],
+    "^i": ["ⁱ", "Superscript Latin Small Letter I"]
+  },
+
+  " Subscripts": {
+    "_0": ["₀", "Subscript Zero"],
+    "_1": ["₁", "Subscript One"],
+    "_2": ["₂", "Subscript Two"],
+    "_3": ["₃", "Subscript Three"],
+    "_4": ["₄", "Subscript Four"],
+    "_5": ["₅", "Subscript Five"],
+    "_6": ["₆", "Subscript Six"],
+    "_7": ["₇", "Subscript Seven"],
+    "_8": ["₈", "Subscript Eight"],
+    "_9": ["₉", "Subscript Nine"],
+    "_+": ["₊", "Subscript Plus"],
+    "_-": ["₋", "Subscript Minus"],
+    "_=": ["₌", "Subscript Equals"],
+    "_(": ["₍", "Subscript Left Parenthesis"],
+    "_)": ["₎", "Subscript Right Parenthesis"],
+    "_x": ["ₓ", "Subscript Latin Small Letter X"],
+    "_a": ["ₐ", "Subscript Latin Small Letter A"],
+    "_e": ["ₑ", "Subscript Latin Small Letter E"],
+    "_i": ["ᵢ", "Subscript Latin Small Letter I"],
+    "_o": ["ₒ", "Subscript Latin Small Letter O"],
+    "_r": ["ᵣ", "Subscript Latin Small Letter R"],
+    "_u": ["ᵤ", "Subscript Latin Small Letter U"],
+    "_v": ["ᵥ", "Subscript Latin Small Letter V"]
+  },
+
+  " Arrows": {
+    "->": ["→", "Rightwards Arrow"],
+    "<-": ["←", "Leftwards Arrow"],
+    "<->": ["↔", "Left-Right Arrow"],
+    "-->": ["⟶", "Long Rightwards Arrow"],
+    "<--": ["⟵", "Long Leftwards Arrow"],
+    "|->": ["↦", "Rightwards Arrow from Bar"],
+    "<-|": ["↤", "Leftwards Arrow to Bar"]
+  },
+
+  " Logic": {
+    "all": ["∀", "For All"],
+    "ex": ["∃", "There Exists"],
+    "!ex": ["∄", "There Does Not Exist"],
+    "in": ["∈", "Element Of"],
+    "/in": ["∉", "Not an Element Of"],
+    "not": ["¬", "Not Sign"],
+    "and": ["∧", "Logical And"],
+    "or": ["∨", "Logical Or"],
+    "xor": ["⊕", "Circled Plus (XOR)"],
+    "nand": ["⊼", "NAND"],
+    "nor": ["⊽", "NOR"]
+  },
+
+  " Sets": {
+    "sub": ["⊂", "Subset Of"],
+    "sube": ["⊆", "Subset Of or Equal To"],
+    "sup": ["⊃", "Superset Of"],
+    "supe": ["⊇", "Superset Of or Equal To"],
+    "nullset": ["∅", "Empty Set"],
+    "|R": ["ℝ", "Double-Struck Capital R (Real Number Set)"],
+    "|N": ["ℕ", "Double-Struck Capital N (Natural Number Set)"],
+    "|Z": ["ℤ", "Double-Struck Capital Z (Integer Set)"],
+    "|Q": ["ℚ", "Double-Struck Capital Q (Rational Number Set)"],
+    "|C": ["ℂ", "Double-Struck Capital C (Complex Number Set)"]
+  },
+
+  " Calculus": {
+    "int": ["∫", "Integral"],
+    "iint": ["∬", "Double Integral"],
+    "iiint": ["∭", "Triple Integral"],
+    "oint": ["∮", "Contour Integral"],
+    "lim": ["lim", "Limit (text 'lim')"],
+    "grad": ["∇", "Nabla (Gradient)"],
+    "del": ["∇", "Nabla (Gradient)"],
+    "partial": ["∂", "Partial Differential"]
+  },
+
+  " Algebra": {
+    "sum": ["∑", "Summation"],
+    "prod": ["∏", "Product"],
+    "sqrt": ["√", "Square Root"],
+    "cbrt": ["∛", "Cube Root"],
+    "propto": ["∝", "Proportional To"],
+    "angle": ["∠", "Angle"],
+    "perp": ["⊥", "Perpendicular"],
+    "parallel": ["∥", "Parallel To"]
+  },
+
+  " Operators": {
+    "dot": ["∙", "Bullet Operator"],
+    "cdot": ["⋅", "Dot Operator"],
+    "times": ["×", "Multiplication Sign"],
+    "div": ["÷", "Division Sign"],
+    "circ": ["∘", "Ring Operator"],
+    "bullet": ["•", "Bullet"]
+  },
+
+  " Comparison": {
+    "==": ["≡", "Identical To"],
+    "!=": ["≠", "Not Equal To"],
+    "<=": ["≤", "Less-Than or Equal To"],
+    ">=": ["≥", "Greater-Than or Equal To"],
+    "+-": ["±", "Plus-Minus Sign"],
+    "-+": ["∓", "Minus-Plus Sign"],
+    "approx": ["≈", "Almost Equal To"],
+    "cong": ["≅", "Approximately Equal Or Equal To"],
+    "notcong": ["≇", "Neither Approximate Nor Equal To"],
+    "sim": ["∼", "Tilde Operator"],
+    "nsim": ["≁", "Not Tilde"]
+  },
+
+  " Constants & Misc": {
+    "inf": ["∞", "Infinity"],
+    "deg": ["°", "Degree Sign"],
+    "prime": ["′", "Prime"],
+    "dblprime": ["″", "Double Prime"],
+    "tripleprime": ["‴", "Triple Prime"],
+    "prop": ["∝", "Proportional To"]
+  }
+}

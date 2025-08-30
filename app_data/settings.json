@@ -1,0 +1,25 @@
+{
+  "default_length_unit": "mm",
+  "default_time_unit": "s",
+  "round_digits": 10,
+  "typing_method": "Typing (Slower)",
+  "deleting_method": "Keypresses (Slower)",
+  "starter": ";;",
+  "enabled_categories": {
+    "Emojis": true,
+    "Maths": true,
+    "Shapes": false,
+    "Legal": true,
+    "Common": true,
+    "Test": false,
+    "Other Characters": true,
+    "IPA": false,
+    "Punctuations": false,
+    "Currency": false,
+    "Custom": false,
+    "Greek Letters": false,
+    "Arrows": true
+  },
+  "enable_search": true,
+  "search_limit": 35
+}

@@ -1,0 +1,888 @@
+{
+  " Faces": {
+    "smile": [
+      "😀",
+      "Grinning Face"
+    ],
+    "laugh": [
+      "😂",
+      "Face with Tears of Joy"
+    ],
+    "wink": [
+      "😉",
+      "Winking Face"
+    ],
+    "sunglasses": [
+      "😎",
+      "Smiling Face with Sunglasses"
+    ],
+    "thinking": [
+      "🤔",
+      "Thinking Face"
+    ],
+    "sleeping": [
+      "😴",
+      "Sleeping Face"
+    ],
+    "drool": [
+      "🤤",
+      "Drooling Face"
+    ],
+    "angry": [
+      "😠",
+      "Angry Face"
+    ],
+    "rage": [
+      "😡",
+      "Pouting Face"
+    ],
+    "cry": [
+      "😢",
+      "Crying Face"
+    ],
+    "sob": [
+      "😭",
+      "Loudly Crying Face"
+    ],
+    "wow": [
+      "😮",
+      "Face with Open Mouth"
+    ],
+    "shocked": [
+      "😱",
+      "Face Screaming in Fear"
+    ],
+    "party": [
+      "🥳",
+      "Partying Face"
+    ],
+    "clown": [
+      "🤡",
+      "Clown Face"
+    ],
+    "alien": [
+      "👽",
+      "Alien"
+    ],
+    "ghost": [
+      "👻",
+      "Ghost"
+    ],
+    "poop": [
+      "💩",
+      "Pile of Poo"
+    ]
+  },
+  " People": {
+    "person": [
+      "🧑",
+      "Person"
+    ],
+    "man": [
+      "👨",
+      "Man"
+    ],
+    "woman": [
+      "👩",
+      "Woman"
+    ],
+    "baby": [
+      "👶",
+      "Baby"
+    ],
+    "old-man": [
+      "👴",
+      "Old Man"
+    ],
+    "old-woman": [
+      "👵",
+      "Old Woman"
+    ],
+    "superhero": [
+      "🦸",
+      "Superhero"
+    ],
+    "supervillain": [
+      "🦹",
+      "Supervillain"
+    ],
+    " Health": {
+      "doctor": [
+        "🧑‍⚕️",
+        "Health Worker"
+      ],
+      "scientist": [
+        "🧑‍🔬",
+        "Scientist"
+      ],
+      "teacher": [
+        "🧑‍🏫",
+        "Teacher"
+      ],
+      "student": [
+        "🧑‍🎓",
+        "Student"
+      ]
+    },
+    " Family": {
+      "family": [
+        "👪",
+        "Family"
+      ],
+      "family-man-woman-boy": [
+        "👨‍👩‍👦",
+        "Family: Man, Woman, Boy"
+      ],
+      "family-man-man-girl": [
+        "👨‍👨‍👧",
+        "Family: Two Men, Girl"
+      ]
+    }
+  },
+  " Nature": {
+    " Plants": {
+      "tree": [
+        "🌳",
+        "Deciduous Tree"
+      ],
+      "evergreen": [
+        "🌲",
+        "Evergreen Tree"
+      ],
+      "palm": [
+        "🌴",
+        "Palm Tree"
+      ],
+      "cactus": [
+        "🌵",
+        "Cactus"
+      ],
+      "bamboo": [
+        "🎍",
+        "Pine Decoration (Bamboo)"
+      ],
+      "flower": [
+        "🌸",
+        "Cherry Blossom"
+      ],
+      "rose": [
+        "🌹",
+        "Rose"
+      ],
+      "sunflower": [
+        "🌻",
+        "Sunflower"
+      ],
+      "tulip": [
+        "🌷",
+        "Tulip"
+      ],
+      "four-leaf": [
+        "🍀",
+        "Four Leaf Clover"
+      ],
+      "maple-leaf": [
+        "🍁",
+        "Maple Leaf"
+      ]
+    },
+    " Animals": {
+      "monkey": [
+        "🐒",
+        "Monkey"
+      ],
+      "gorilla": [
+        "🦍",
+        "Gorilla"
+      ],
+      "orangutan": [
+        "🦧",
+        "Orangutan"
+      ],
+      "dog": [
+        "🐕",
+        "Dog"
+      ],
+      "poodle": [
+        "🐩",
+        "Poodle"
+      ],
+      "raccoon": [
+        "🦝",
+        "Raccoon"
+      ],
+      "cat": [
+        "🐈",
+        "Cat"
+      ],
+      "black-cat": [
+        "🐈‍⬛",
+        "Black Cat"
+      ],
+      "tiger": [
+        "🐅",
+        "Tiger"
+      ],
+      "leopard": [
+        "🐆",
+        "Leopard"
+      ],
+      "horse": [
+        "🐎",
+        "Horse"
+      ],
+      "zebra": [
+        "🦓",
+        "Zebra"
+      ],
+      "deer": [
+        "🦌",
+        "Deer"
+      ],
+      "bison": [
+        "🦬",
+        "Bison"
+      ],
+      "ox": [
+        "🐂",
+        "Ox"
+      ],
+      "water-buffalo": [
+        "🐃",
+        "Water Buffalo"
+      ],
+      "cow": [
+        "🐄",
+        "Cow"
+      ],
+      "pig": [
+        "🐖",
+        "Pig"
+      ],
+      "boar": [
+        "🐗",
+        "Boar"
+      ],
+      "ram": [
+        "🐏",
+        "Ram"
+      ],
+      "ewe": [
+        "🐑",
+        "Ewe"
+      ],
+      "goat": [
+        "🐐",
+        "Goat"
+      ],
+      "camel-1-hump": [
+        "🐪",
+        "Dromedary Camel"
+      ],
+      "camel-2-hump": [
+        "🐫",
+        "Bactrian Camel"
+      ],
+      "llama": [
+        "🦙",
+        "Llama"
+      ],
+      "giraffe": [
+        "🦒",
+        "Giraffe"
+      ],
+      "elephant": [
+        "🐘",
+        "Elephant"
+      ],
+      "mammoth": [
+        "🦣",
+        "Mammoth"
+      ],
+      "rhinoceros": [
+        "🦏",
+        "Rhinoceros"
+      ],
+      "hippopotamus": [
+        "🦛",
+        "Hippopotamus"
+      ],
+      "mouse": [
+        "🐁",
+        "Mouse"
+      ],
+      "rat": [
+        "🐀",
+        "Rat"
+      ],
+      "rabbit": [
+        "🐇",
+        "Rabbit"
+      ],
+      "chipmunk": [
+        "🐿️",
+        "Chipmunk"
+      ],
+      "beaver": [
+        "🦫",
+        "Beaver"
+      ],
+      "hedgehog": [
+        "🦔",
+        "Hedgehog"
+      ],
+      "bat": [
+        "🦇",
+        "Bat"
+      ],
+      "polar-bear": [
+        "🐻‍❄️",
+        "Polar Bear"
+      ],
+      "koala": [
+        "🐨",
+        "Koala"
+      ],
+      "sloth": [
+        "🦥",
+        "Sloth"
+      ],
+      "otter": [
+        "🦦",
+        "Otter"
+      ],
+      "skunk": [
+        "🦨",
+        "Skunk"
+      ],
+      "kangaroo": [
+        "🦘",
+        "Kangaroo"
+      ],
+      "badger": [
+        "🦡",
+        "Badger"
+      ],
+      "turkey": [
+        "🦃",
+        "Turkey"
+      ],
+      "chicken": [
+        "🐔",
+        "Chicken"
+      ],
+      "rooster": [
+        "🐓",
+        "Rooster"
+      ],
+      "baby-chick": [
+        "🐤",
+        "Baby Chick"
+      ],
+      "bird": [
+        "🐦",
+        "Bird"
+      ],
+      "penguin": [
+        "🐧",
+        "Penguin"
+      ],
+      "dove": [
+        "🕊️",
+        "Dove"
+      ],
+      "eagle": [
+        "🦅",
+        "Eagle"
+      ],
+      "duck": [
+        "🦆",
+        "Duck"
+      ],
+      "swan": [
+        "🦢",
+        "Swan"
+      ],
+      "owl": [
+        "🦉",
+        "Owl"
+      ],
+      "dodo": [
+        "🦤",
+        "Dodo"
+      ],
+      "flamingo": [
+        "🦩",
+        "Flamingo"
+      ],
+      "peacock": [
+        "🦚",
+        "Peacock"
+      ],
+      "parrot": [
+        "🦜",
+        "Parrot"
+      ],
+      "black-bird": [
+        "🐦‍⬛",
+        "Black Bird"
+      ],
+      "feather": [
+        "🪶",
+        "Feather"
+      ],
+      "goose": [
+        "🪿",
+        "Goose"
+      ],
+      "frog": [
+        "🐸",
+        "Frog"
+      ],
+      "crocodile": [
+        "🐊",
+        "Crocodile"
+      ],
+      "turtle": [
+        "🐢",
+        "Turtle"
+      ],
+      "lizard": [
+        "🦎",
+        "Lizard"
+      ],
+      "snake": [
+        "🐍",
+        "Snake"
+      ],
+      "sauropod": [
+        "🦕",
+        "Sauropod"
+      ],
+      "t-rex": [
+        "🦖",
+        "T-Rex"
+      ],
+      "spouting-whale": [
+        "🐳",
+        "Spouting Whale"
+      ],
+      "whale": [
+        "🐋",
+        "Whale"
+      ],
+      "dolphin": [
+        "🐬",
+        "Dolphin"
+      ],
+      "seal": [
+        "🦭",
+        "Seal"
+      ],
+      "fish": [
+        "🐟",
+        "Fish"
+      ],
+      "tropical-fish": [
+        "🐠",
+        "Tropical Fish"
+      ],
+      "blowfish": [
+        "🐡",
+        "Blowfish"
+      ],
+      "shark": [
+        "🦈",
+        "Shark"
+      ],
+      "octopus": [
+        "🐙",
+        "Octopus"
+      ],
+      "spiral-shell": [
+        "🐚",
+        "Spiral Shell"
+      ],
+      "coral": [
+        "🪸",
+        "Coral"
+      ],
+      "jellyfish": [
+        "🪼",
+        "Jellyfish"
+      ],
+      "snail": [
+        "🐌",
+        "Snail"
+      ],
+      "butterfly": [
+        "🦋",
+        "Butterfly"
+      ],
+      "bug": [
+        "🐛",
+        "Bug"
+      ],
+      "ant": [
+        "🐜",
+        "Ant"
+      ],
+      "honeybee": [
+        "🐝",
+        "Honeybee"
+      ],
+      "beetle": [
+        "🪲",
+        "Beetle"
+      ],
+      "lady-beetle": [
+        "🐞",
+        "Lady Beetle"
+      ],
+      "cricket": [
+        "🦗",
+        "Cricket"
+      ],
+      "cockroach": [
+        "🪳",
+        "Cockroach"
+      ],
+      "spider": [
+        "🕷️",
+        "Spider"
+      ],
+      "scorpion": [
+        "🦂",
+        "Scorpion"
+      ],
+      "mosquito": [
+        "🦟",
+        "Mosquito"
+      ],
+      "fly": [
+        "🪰",
+        "Fly"
+      ],
+      "worm": [
+        "🪱",
+        "Worm"
+      ],
+      "microbe": [
+        "🦠",
+        "Microbe"
+      ]
+    },
+    " Weather": {
+      "sun": [
+        "☀️",
+        "Sun"
+      ],
+      "cloud": [
+        "☁️",
+        "Cloud"
+      ],
+      "rain": [
+        "🌧️",
+        "Cloud with Rain"
+      ],
+      "thunder": [
+        "⛈️",
+        "Thunder Cloud and Rain"
+      ],
+      "snow": [
+        "❄️",
+        "Snowflake"
+      ],
+      "tornado": [
+        "🌪️",
+        "Tornado"
+      ],
+      "rainbow": [
+        "🌈",
+        "Rainbow"
+      ],
+      "umbrella": [
+        "☂️",
+        "Umbrella"
+      ]
+    }
+  },
+  " Food": {
+    " Fruit": {
+      "apple": [
+        "🍎",
+        "Red Apple"
+      ],
+      "green-apple": [
+        "🍏",
+        "Green Apple"
+      ],
+      "banana": [
+        "🍌",
+        "Banana"
+      ],
+      "cherries": [
+        "🍒",
+        "Cherries"
+      ],
+      "grapes": [
+        "🍇",
+        "Grapes"
+      ],
+      "melon": [
+        "🍈",
+        "Melon"
+      ],
+      "watermelon": [
+        "🍉",
+        "Watermelon"
+      ],
+      "peach": [
+        "🍑",
+        "Peach"
+      ],
+      "pineapple": [
+        "🍍",
+        "Pineapple"
+      ],
+      "strawberry": [
+        "🍓",
+        "Strawberry"
+      ],
+      "kiwi": [
+        "🥝",
+        "Kiwi Fruit"
+      ]
+    },
+    " Vegetable": {
+      "carrot": [
+        "🥕",
+        "Carrot"
+      ],
+      "corn": [
+        "🌽",
+        "Ear of Corn"
+      ],
+      "broccoli": [
+        "🥦",
+        "Broccoli"
+      ],
+      "cucumber": [
+        "🥒",
+        "Cucumber"
+      ],
+      "onion": [
+        "🧅",
+        "Onion"
+      ],
+      "garlic": [
+        "🧄",
+        "Garlic"
+      ],
+      "potato": [
+        "🥔",
+        "Potato"
+      ],
+      "tomato": [
+        "🍅",
+        "Tomato"
+      ]
+    },
+    " Meals": {
+      "bread": [
+        "🍞",
+        "Bread"
+      ],
+      "croissant": [
+        "🥐",
+        "Croissant"
+      ],
+      "pizza": [
+        "🍕",
+        "Pizza"
+      ],
+      "burger": [
+        "🍔",
+        "Hamburger"
+      ],
+      "fries": [
+        "🍟",
+        "French Fries"
+      ],
+      "taco": [
+        "🌮",
+        "Taco"
+      ],
+      "burrito": [
+        "🌯",
+        "Burrito"
+      ],
+      "sushi": [
+        "🍣",
+        "Sushi"
+      ],
+      "ramen": [
+        "🍜",
+        "Steaming Bowl"
+      ],
+      "ice-cream": [
+        "🍨",
+        "Ice Cream"
+      ],
+      "cake": [
+        "🎂",
+        "Birthday Cake"
+      ],
+      "cookie": [
+        "🍪",
+        "Cookie"
+      ]
+    }
+  },
+  " Objects": {
+    " Music": {
+      "music-note": [
+        "🎵",
+        "Musical Note"
+      ],
+      "music-notes": [
+        "🎶",
+        "Multiple Musical Notes"
+      ],
+      "guitar": [
+        "🎸",
+        "Guitar"
+      ],
+      "violin": [
+        "🎻",
+        "Violin"
+      ],
+      "trumpet": [
+        "🎺",
+        "Trumpet"
+      ],
+      "drum": [
+        "🥁",
+        "Drum"
+      ],
+      "headphones": [
+        "🎧",
+        "Headphones"
+      ]
+    },
+    " Sports": {
+      "soccer": [
+        "⚽",
+        "Soccer Ball"
+      ],
+      "basketball": [
+        "🏀",
+        "Basketball"
+      ],
+      "baseball": [
+        "⚾",
+        "Baseball"
+      ],
+      "tennis": [
+        "🎾",
+        "Tennis"
+      ],
+      "football": [
+        "🏈",
+        "American Football"
+      ],
+      "rugby": [
+        "🏉",
+        "Rugby Football"
+      ],
+      "golf": [
+        "⛳",
+        "Flag in Hole"
+      ],
+      "boxing": [
+        "🥊",
+        "Boxing Glove"
+      ],
+      "martial-arts": [
+        "🥋",
+        "Martial Arts Uniform"
+      ]
+    },
+    " Tech": {
+      "computer": [
+        "💻",
+        "Laptop"
+      ],
+      "desktop": [
+        "🖥️",
+        "Desktop Computer"
+      ],
+      "keyboard": [
+        "⌨️",
+        "Keyboard"
+      ],
+      "mouse": [
+        "🖱️",
+        "Computer Mouse"
+      ],
+      "phone": [
+        "📱",
+        "Mobile Phone"
+      ],
+      "camera": [
+        "📷",
+        "Camera"
+      ],
+      "tv": [
+        "📺",
+        "Television"
+      ],
+      "light-bulb": [
+        "💡",
+        "Light Bulb"
+      ]
+    }
+  },
+  " Symbols": {
+    "heart": [
+      "❤️",
+      "Red Heart"
+    ],
+    "broken-heart": [
+      "💔",
+      "Broken Heart"
+    ],
+    "star": [
+      "⭐",
+      "Star"
+    ],
+    "sparkles": [
+      "✨",
+      "Sparkles"
+    ],
+    "fire": [
+      "🔥",
+      "Fire"
+    ],
+    "droplet": [
+      "💧",
+      "Droplet"
+    ],
+    "check": [
+      "✔️",
+      "Check Mark"
+    ],
+    "cross": [
+      "❌",
+      "Cross Mark"
+    ],
+    "warning": [
+      "⚠️",
+      "Warning"
+    ],
+    "info": [
+      "ℹ️",
+      "Information"
+    ]
+  }
+}

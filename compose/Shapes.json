@@ -1,0 +1,54 @@
+{
+  "circle": ["⚪", "White Circle"],
+  "circle-black": ["⚫", "Black Circle"],
+  "dot": ["•", "Bullet Dot"],
+  "bullet": ["‣", "Triangular Bullet"],
+  "radio-button": ["◉", "Fisheye / Radio Button"],
+  "record": ["⏺️", "Record Symbol"],
+
+  "square": ["◻️", "White Square"],
+  "square-black": ["◼️", "Black Square"],
+  "square-lt": ["▪", "Black Small Square"],
+  "square-sm": ["▫", "White Small Square"],
+
+  "rect": ["▬", "Black Rectangle"],
+  "rect-thin": ["▭", "White Rectangle"],
+
+  "diamond": ["◆", "Black Diamond"],
+  "diamond-hollow": ["◇", "White Diamond"],
+  "diamond-sm": ["♦", "Black Diamond Suit"],
+  "diamond-sm-hollow": ["♢", "White Diamond Suit"],
+
+  "triangle-up": ["▲", "Black Up-Pointing Triangle"],
+  "triangle-down": ["▼", "Black Down-Pointing Triangle"],
+  "triangle-left": ["◀", "Black Left-Pointing Triangle"],
+  "triangle-right": ["▶", "Black Right-Pointing Triangle"],
+  "triangle-up-hollow": ["△", "White Up-Pointing Triangle"],
+  "triangle-down-hollow": ["▽", "White Down-Pointing Triangle"],
+  "triangle-left-hollow": ["◁", "White Left-Pointing Triangle"],
+  "triangle-right-hollow": ["▷", "White Right-Pointing Triangle"],
+
+  "star": ["★", "Black Star"],
+  "star-hollow": ["☆", "White Star"],
+  "star-sm": ["✦", "Sparkle Star"],
+  "star-sm-hollow": ["✧", "Sparkle Star (Hollow)"],
+  "sparkle": ["❇", "Heavy Sparkle"],
+  "asterisk": ["✱", "Heavy Asterisk"],
+
+  "heart": ["♥", "Black Heart Suit"],
+  "heart-hollow": ["♡", "White Heart Suit"],
+  "spade": ["♠", "Black Spade Suit"],
+  "club": ["♣", "Black Club Suit"],
+  "diamond-card": ["♦", "Black Diamond Suit"],
+
+  "pentagon": ["⬟", "Pentagon (White)"],
+  "hexagon": ["⬢", "Black Hexagon"],
+  "octagon": ["⯃", "Horizontal Octagon"],
+
+  "check": ["✔", "Check Mark"],
+  "x": ["✖", "Heavy Multiplication X"],
+  "cross": ["❌", "Cross Mark"],
+  "check-box": ["☑", "Ballot Box with Check"],
+  "ballot-box": ["☐", "Ballot Box"],
+  "ballot-box-x": ["☒", "Ballot Box with X"]
+}
